@@ -521,3 +521,44 @@ window.addEventListener("resize", function () {
     }
 
 });
+
+
+/* PROJECT CAROUSEL ARROW NAVIGATION */
+
+const previousproject = document.querySelector(".secondprojectarrow.prev");
+const nextproject = document.querySelector(".secondprojectarrow.next");
+
+
+function moveCarousel(direction) {
+
+    if (totalprojects <= 1) return;
+
+    activeproject = wrapindex(activeproject + direction);
+
+    dragProgress = 0;
+
+    updatecarousel();
+
+}
+
+
+/* PREVIOUS PROJECT */
+
+previousproject.addEventListener("click", function (event) {
+
+    event.stopPropagation();
+
+    moveCarousel(-1);
+
+});
+
+
+/* NEXT PROJECT */
+
+nextproject.addEventListener("click", function (event) {
+
+    event.stopPropagation();
+
+    moveCarousel(1);
+
+});

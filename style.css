@@ -140,11 +140,11 @@ p {
 
 
 .heroheading h1{
-    font-size: 100px;
+    font-size: 80px;
     font-weight: 600;
     text-align: center;
     margin: 0;
-    margin-top: 180px;
+    margin-top: 120px;
 
 }
 
@@ -258,9 +258,9 @@ p {
 
 .statementsection p{
     width: 55%;
-    font-size: 32px;
+    font-size: 28px;
     font-weight: 600;
-    line-height: 1.2;
+    line-height: 1.6;
     letter-spacing: -0.04em;
     text-align: center;
     margin: 0;
@@ -283,19 +283,20 @@ p {
 /* BACKGROUND WORDS */
 .reeltext{
     position: absolute;
-    font-size: 80px;
+    font-size: 60px;
     font-weight: 500;
     color: #D6D6D6;
     margin: 0;
+    /* margin-left: 100px; */
     z-index: 1;
 }
 
 .reeltextleft{
-    left: 14%;
+    left: 22%;
 }
 
 .reeltextright{
-    right: 14%;
+    right: 22%;
 }
 
 /* VIDEO PREVIEW */
@@ -878,7 +879,7 @@ p {
 }
 
 .selectedheading h2 {
-    font-size: 100px;
+    font-size: 80px;
     font-weight: 600;
     letter-spacing: -0.07em;
     line-height: 1.05;
@@ -963,15 +964,63 @@ p {
 
 /* PROJECT SHOWCASE 2 */
 
+/* PROJECT SHOWCASE 2 - NAVIGATION ARROWS */
+
+.secondprojectarrow {
+    width: 52px;
+    height: 52px;
+    position: absolute;
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-50%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid #1F1F1F;
+    border-radius: 50%;
+    background-color: #EFEEEC;
+    color: #1F1F1F;
+
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 500;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.secondprojectarrow.prev {
+    left: calc(50% - 300px);
+    right: auto;
+}
+
+.secondprojectarrow.next {
+    right: calc(50% - 300px);
+    left: auto;
+}
+
+.secondprojectarrow:hover {
+    background-color: #6B4CFF;
+    color: #FFFFFF;
+    border-color: #6B4CFF;
+    transform: translateY(-50%) scale(1.08);
+}
+
 .secondprojectshowcase {
     width: 100%;
-    height: 800px;
+    height: 650px;
     position: relative;
     overflow: hidden;
     margin: 0;
     cursor: grab;
     user-select: none;
     touch-action: pan-y;
+    /* background-color: #6B4CFF; */
 
 }
 
@@ -982,17 +1031,17 @@ p {
     height: auto;
     position: relative;
     background-color: #6B4CFF;
-    top: 372px;
+    top: 270px;
 }
 
 /* PROJECT CARD */
 
 /* PROJECT CARD */
 .secondprojectcard {
-    width: 32vw;
-    height: 600px;
+    width: clamp(320px, 27vw, 400px);
+    height: 480px;
     flex-shrink: 0;
-    padding: 28px;
+    padding: 26px;
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
@@ -1050,10 +1099,10 @@ p {
 /* PROJECT TITLE */
 
 .secondprojecttitle {
-    font-size: 52px;
+    font-size: 48px;
     font-weight: 600;
     letter-spacing: -0.05em;
-    margin: 35px 0 15px;
+    margin: 25px 0 12px;
     color: #EFEEEC;
 }
 
@@ -1072,8 +1121,8 @@ p {
 
 .secondprojectimage {
     width: 100%;
-    height: 250px;
-    margin-top: 30px;
+    height: 210px;
+    margin-top: 25px;
     overflow: hidden;
     border-radius: 8px;
 }
@@ -1100,7 +1149,7 @@ p {
     justify-content: space-between;
     align-items: center;
     padding: 15px 18px;
-    margin-top: 30px;
+    margin-top: 22px;
     background-color: #EFEEEC;
     color: #1F1F1F;
     border-radius: 3px;
@@ -1119,7 +1168,7 @@ p {
     background-color: #1F1F1F;
     color: #EFEEEC;
     overflow: hidden;
-    margin-top: 100px;
+    margin-top: 30px;
 }
 
 
@@ -1143,7 +1192,7 @@ p {
 }
 
 .processtitle {
-    font-size: 100px;
+    font-size: 80px;
     line-height: 1.02;
     letter-spacing: -0.075em;
     font-weight: 600;
@@ -2013,6 +2062,26 @@ html {
     }
 
 
+    .secondprojectarrow {
+        top: 50%;
+        bottom: auto;
+        transform: translateY(-50%);
+        width: 40px;
+        height: 40px;
+        font-size: 19px;
+    }
+
+    .secondprojectarrow.prev {
+        left: 0;
+        right: auto;
+    }
+
+    .secondprojectarrow.next {
+        right: 0;
+        left: auto;
+    }
+
+
     /* SELECTED WORKS */
     .selectedsection {
         height: auto;
@@ -2059,17 +2128,17 @@ html {
 
     /* PROJECT SHOWCASE 2 */
     .secondprojectshowcase {
-        height: 680px;
+        height: 590px;
     }
 
     .secondprojecttrack {
-        top: 315px;
+        top: 295px;
     }
 
     .secondprojectcard {
-        width: 78vw;
+        width: 84vw;
         max-width: 430px;
-        height: 520px;
+        height: 460px;
         padding: 20px;
         border-radius: 13px;
     }
@@ -2089,8 +2158,8 @@ html {
     }
 
     .secondprojectimage {
-        height: 210px;
-        margin-top: 25px;
+        height: 180px;
+        margin-top: 20px;
     }
 
     .secondprojectaction {
