@@ -562,3 +562,60 @@ nextproject.addEventListener("click", function (event) {
     moveCarousel(1);
 
 });
+
+
+/* ==================================
+   SCROLL REVEAL INTERACTION
+================================== */
+
+const revealElements = document.querySelectorAll(`
+    .heroheading,
+    .herodescription,
+    .statementsection p,
+    .reelpreview,
+    .leftpanel,
+    .rightabout,
+    .selectedheading,
+    .selecteddescription,
+    .selectedfilters,
+    .processintro,
+    .processstagehead,
+    .processstageinfo,
+    .processvisual,
+    .processclosing,
+    .contactformintro,
+    .formgroup,
+    .contactsubmit,
+    .footerTop,
+    .footerBottom
+`);
+
+const revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("reveal-active");
+
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    },
+    {
+        threshold: 0.15
+    }
+);
+
+
+/* OBSERVE ALL ELEMENTS */
+
+revealElements.forEach(element => {
+
+    revealObserver.observe(element);
+
+});
